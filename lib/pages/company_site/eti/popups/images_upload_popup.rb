@@ -18,7 +18,7 @@ module CompanySite
         end
 
         def upload_from_file(file_path)
-          self.upload_image_input = file_path
+          upload_file(upload_image_input_element, file_path)
 
           wait_until_loaded
         end
